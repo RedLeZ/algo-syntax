@@ -1,0 +1,40 @@
+{
+  "name": "algo-syntax",
+  "displayName": "Algo Language Support",
+  "description": "Syntax highlighting for .algo (AlgTPy) files",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "GPL-3.0-or-later",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "algo",
+        "aliases": ["Algo", "algo"],
+        "extensions": [".algo"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "algo",
+        "scopeName": "source.algo",
+        "path": "./syntaxes/algo.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      { "language": "algo", "path": "./snippets/algo.code-snippets" }
+    ],
+    "iconThemes": [
+      {
+        "id": "algo-icons",
+        "label": "Algo Icons",
+        "path": "./fileicons/algo-icon-theme.json"
+      }
+    ]
+  }
+}

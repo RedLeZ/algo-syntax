@@ -1,0 +1,75 @@
+{
+  "Algo: fonction": {
+    "prefix": ["fn", "fonction"],
+    "body": [
+      "fonction ${1:Nom}(${2:params}) : ${3:type}",
+      "Debut",
+      "    ${0}",
+      "    retourner ${4:valeur}",
+      "Fin"
+    ],
+    "description": "Déclare une fonction"
+  },
+  "Algo: procédure": {
+    "prefix": ["proc", "procedure"],
+    "body": [
+      "procedure ${1:Nom}(${2:params})",
+      "Debut",
+      "    ${0}",
+      "Fin"
+    ],
+    "description": "Déclare une procédure"
+  },
+  "Algo: ouvrir fichier texte": {
+    "prefix": ["ouvrirf"],
+    "body": [
+      "ouvrir(${1:chemin}, ${2:f}, ${3|r,w,a|})"
+    ],
+    "description": "Ouvrir un fichier texte (r/w/a)"
+  },
+  "Algo: ouvrir fichier binaire": {
+    "prefix": ["ouvrirfb"],
+    "body": [
+      "ouvrir(${1:chemin}, ${2:f}, ${3|rb,wb,ab|})"
+    ],
+    "description": "Ouvrir un fichier binaire (rb/wb/ab)"
+  },
+  "Algo: écrire dans fichier": {
+    "prefix": ["ecriref"],
+    "body": [
+      "ecrire(${1:f}, ${2:expr})"
+    ],
+    "description": "Écrire une expression dans un fichier"
+  },
+  "Algo: lire tout le fichier": {
+    "prefix": ["liref"],
+    "body": [
+      "lire(${1:f}, ${2:variable})"
+    ],
+    "description": "Lire tout le contenu d'un fichier texte dans une variable"
+  },
+  "Algo: lire une ligne": {
+    "prefix": ["lireln"],
+    "body": [
+      "lireln(${1:f}, ${2:ligne})"
+    ],
+    "description": "Lire une ligne depuis un fichier texte"
+  },
+  "Algo: boucle lecture par lignes": {
+    "prefix": ["bouclef"],
+    "body": [
+      "tant que non finfichier(${1:f}) faire",
+      "    lireln(${1:f}, ${2:ligne})",
+      "    ecrire(${2:ligne})",
+      "fin_tant_que"
+    ],
+    "description": "Boucle de lecture ligne par ligne avec finfichier"
+  },
+  "Algo: fermer fichier": {
+    "prefix": ["fermerf"],
+    "body": [
+      "fermer(${1:f})"
+    ],
+    "description": "Fermer un fichier"
+  }
+}

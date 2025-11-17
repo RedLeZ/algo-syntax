@@ -1,0 +1,113 @@
+{
+  "name": "Algo",
+  "scopeName": "source.algo",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#chars" },
+    { "include": "#numbers" },
+    { "include": "#booleans" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+  { "include": "#operators" },
+  { "include": "#file-modes" },
+    { "include": "#function-decl" },
+    { "include": "#procedure-decl" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.algo",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.algo",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.algo",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            { "match": "\\\\.", "name": "constant.character.escape.algo" }
+          ]
+        }
+      ]
+    },
+    "chars": {
+      "patterns": [
+        {
+          "name": "string.quoted.single.algo",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            { "match": "\\\\.", "name": "constant.character.escape.algo" }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.algo",
+          "match": "\\b\\d+(?:\\.\\d+)?\\b"
+        }
+      ]
+    },
+    "booleans": {
+      "patterns": [
+        { "name": "constant.language.boolean.algo", "match": "\\b(?:vrai|faux)\\b" }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        { "name": "keyword.control.algo", "match": "\\b(?:algorithme|début|Debut|fin|Fin|TDNT|TDO|fin_tdnt|fin_tdo)\\b" },
+  { "name": "keyword.control.algo", "match": "\\b(?:si|alors|sinon|fin_si|tant|que|faire|fin_tant_que|pour|Pour|de|à|pas|fin_pour|répéter|jusqu(?:’|')?[àa]|selon|cas|autres|fin_selon)\\b" },
+        { "name": "keyword.other.algo", "match": "\\b(?:écrire|ecrire|lire|lireln|ouvrir|fermer|finfichier|retourner)\\b" },
+        { "name": "storage.type.algo", "match": "\\b(?:procedure|procédure|Procédure|Procedure|fonction|Fonction)\\b" }
+      ]
+    },
+    "file-modes": {
+      "patterns": [
+        { "name": "constant.language.mode.algo", "match": "\\b(?:r|w|a|rb|wb|ab)\\b" }
+      ]
+    },
+    "types": {
+      "patterns": [
+        { "name": "storage.type.algo", "match": "\\b(?:entier|réel|reel|booléen|booleen|bool|caractère|caractere|chaîne|chaine|enregistrement|tableau|fichier)\\b" }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        { "name": "keyword.operator.assignment.algo", "match": "<-" },
+  { "name": "keyword.operator.algo", "match": "[-+*/−]" },
+        { "name": "keyword.operator.comparison.algo", "match": "(?:≤|≥|≠|=|<|>)" },
+  { "name": "keyword.operator.word.algo", "match": "\\b(?:et|ou|ouex|non)\\b" },
+  { "name": "keyword.operator.membership.algo", "match": "∈" },
+        { "name": "keyword.operator.address.algo", "match": "@" }
+      ]
+    },
+    "function-decl": {
+      "begin": "^\\s*(?:fonction|Fonction)\\s+([A-Za-z_\u00C0-\u017F][A-Za-z0-9_\u00C0-\u017F]*)",
+      "beginCaptures": {
+        "1": { "name": "entity.name.function.algo" }
+      },
+      "end": "$",
+      "name": "meta.function.declaration.algo"
+    },
+    "procedure-decl": {
+      "begin": "^\\s*(?:procedure|procédure|Procédure|Procedure)\\s+([A-Za-z_\u00C0-\u017F][A-Za-z0-9_\u00C0-\u017F]*)",
+      "beginCaptures": {
+        "1": { "name": "entity.name.function.algo" }
+      },
+      "end": "$",
+      "name": "meta.procedure.declaration.algo"
+    }
+  }
+}

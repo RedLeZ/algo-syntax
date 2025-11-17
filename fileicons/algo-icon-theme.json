@@ -1,0 +1,9 @@
+{
+  "$schema": "vscode://schemas/icon-theme",
+  "iconDefinitions": {
+    "_algoFile": { "iconPath": "../images/file-algo.svg" }
+  },
+  "fileExtensions": {
+    "algo": "_algoFile"
+  }
+}
