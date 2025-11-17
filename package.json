@@ -3,7 +3,8 @@
   "displayName": "Algo Language Support",
   "description": "Syntax highlighting for .algo (AlgTPy) files",
   "version": "0.1.0",
-  "publisher": "local",
+  "publisher": "RedLeZ",
+  "repository": { "type": "git", "url": "https://github.com/RedLeZ/algo-syntax.git" },
   "license": "GPL-3.0-or-later",
   "icon": "images/icon.png",
   "engines": {
