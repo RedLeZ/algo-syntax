@@ -68,7 +68,7 @@
     "keywords": {
       "patterns": [
         { "name": "keyword.control.algo", "match": "\\b(?:algorithme|début|Debut|fin|Fin|TDNT|TDO|fin_tdnt|fin_tdo)\\b" },
-  { "name": "keyword.control.algo", "match": "\\b(?:si|alors|sinon|fin_si|tant|que|faire|fin_tant_que|pour|Pour|de|à|pas|fin_pour|répéter|jusqu(?:’|')?[àa]|selon|cas|autres|fin_selon)\\b" },
+  { "name": "keyword.control.algo", "match": "\\b(?:si|alors|sinon|fin_si|tant|que|faire|fin_tant_que|pour|Pour|de|à|pas|fin_pour|repeter|répéter|jusqu(?:’|')?[àa]|selon|cas|autres|fin_selon)\\b" },
         { "name": "keyword.other.algo", "match": "\\b(?:écrire|ecrire|lire|lireln|ouvrir|fermer|finfichier|retourner)\\b" },
         { "name": "storage.type.algo", "match": "\\b(?:procedure|procédure|Procédure|Procedure|fonction|Fonction)\\b" }
       ]

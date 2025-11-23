@@ -1,8 +1,8 @@
 {
   "name": "algo-syntax",
-  "displayName": "Algo Language Support",
+  "displayName": "Tunisian Algo Language Support",
   "description": "Syntax highlighting for .algo (AlgTPy) files",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "RedLeZ",
   "repository": { "type": "git", "url": "https://github.com/RedLeZ/algo-syntax.git" },
   "license": "GPL-3.0-or-later",
